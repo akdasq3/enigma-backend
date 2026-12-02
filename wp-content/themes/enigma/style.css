@@ -1,0 +1,31 @@
+/*
+Theme Name: Enigma
+Theme URI: https://example.com
+Author: OpenAI
+Description: Enigma Theme.
+Version: 1.0
+Text Domain: enigma
+*/
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.site-header, .site-footer {
+    background: #222;
+    color: #fff;
+    padding: 20px;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.acf-uniqueid-internal-field{
+    display:none;
+}

@@ -1,0 +1,8 @@
+node_modules/
+.env
+.uploads
+adminer.php
+.htaccess
+test.php
+/wp-content/uploads/
+wp-config.php
